@@ -1,0 +1,4 @@
+- insert:
+    - id: scp-clinical-tone
+      name: '@local/dsh-scp-clinical-tone'
+      config: {}

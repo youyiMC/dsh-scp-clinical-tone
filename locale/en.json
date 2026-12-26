@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SCP clinical tone",
+    "description": "Injects the SCP Foundation clinical-tone core guidance only for SCP writing, editing, rewriting, polishing, or translation, or when the user explicitly asks for clinical tone or 临床腔. Ordinary questions and plugin discussion keep normal assistant language. The core guidance is injected into the current task by a host-side gate and is not loaded into untriggered chats. This version includes the core instructions and an on-demand index; domain references and checkers are not built yet."
+  }
+}

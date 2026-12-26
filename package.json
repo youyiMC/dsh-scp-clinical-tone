@@ -1,0 +1,46 @@
+{
+  "name": "@local/dsh-scp-clinical-tone",
+  "version": "0.1.2",
+  "private": true,
+  "description": "按需为 SCP 基金会文本的写作、编辑与翻译注入临床腔核心规范。",
+  "author": "youyiMC",
+  "license": "CC-BY-SA-3.0",
+  "homepage": "https://github.com/youyiMC/dsh-scp-clinical-tone#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/youyiMC/dsh-scp-clinical-tone.git"
+  },
+  "bugs": {
+    "url": "https://github.com/youyiMC/dsh-scp-clinical-tone/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node test/gate.test.mjs && node test/plugin.test.mjs",
+    "test:gate": "node test/gate.test.mjs",
+    "test:plugin": "node test/plugin.test.mjs"
+  }
+}
